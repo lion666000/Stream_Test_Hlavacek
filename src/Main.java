@@ -82,8 +82,8 @@ void main() {
 
             List<String> tags = List.of("java", "api", "kolekce", "lambda", "map");
 
-            List<String> tags2 = tags.stream().collect(Collectors.toList());
-
+            List<String> tags2 = tags.stream().filter((s) -> s.length() > 4).collect(Collectors.toList());
+            System.out.println("Slova: " + tags2.toString());
             break;
     }
 }
